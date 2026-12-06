@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Swaroop
 
-<!--
-**bat-daemon/bat-daemon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Firmware engineer, currently doing an M.E. in Embedded Systems at MSIS, Manipal.
 
-Here are some ideas to get you started:
+- 2 years on OpenBMC server firmware at TCS: C++, Yocto, D-Bus, IPMI and Redfish
+- Contributed fixes to upstream OpenBMC (bmcweb, x86-power-control, IPMI OEM)
+- Now working on bare-metal STM32, FreeRTOS and TinyML on microcontrollers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I work with
+- **Languages:** C, C++, Python (basic)
+- **Embedded Linux:** Yocto, BitBake, systemd, D-Bus, OpenBMC
+- **Microcontrollers:** STM32 (bare-metal, HAL, libopencm3), FreeRTOS
+- **Tools:** GDB, Git, Gerrit
+
+### Featured project
+**[TinyML Thermal and Power Management](https://github.com/bat-daemon/TinyML_Thermal_power_mgmt_project)**: predicts overheating and power spikes 15 seconds ahead on an STM32F446RE using an MLP running on the microcontroller itself.
+
+### Contact
+[LinkedIn](https://www.linkedin.com/in/swaroop-aradhya-nm-6b95a825b/) · nmswarooparadhya@gmail.com
